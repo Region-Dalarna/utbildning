@@ -116,6 +116,6 @@ shinyUI(
         'samhallsanalys@regiondalarna.se'
       )
     ),
-    julspecial(figur = 'gang_bok')
+    sasongspynt(app_namn = 'utbildning')
   )
 )
