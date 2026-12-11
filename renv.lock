@@ -2858,7 +2858,7 @@
     },
     "rdshinyappar": {
       "Package": "rdshinyappar",
-      "Version": "0.0.0.9010",
+      "Version": "0.0.0.9011",
       "Source": "GitHub",
       "Title": "Runtime-hjälpare för Region Dalarnas Shiny-appar",
       "Authors@R": "c( person(\"Peter\", \"Möller\", , \"larspetermoller@gmail.com\", role = c(\"aut\", \"cre\")), person(\"Region Dalarna\", role = \"cph\") )",
@@ -2893,7 +2893,7 @@
       "RemoteRepo": "rdpaket",
       "RemoteSubdir": "packages/rdshinyappar",
       "RemoteRef": "main",
-      "RemoteSha": "a82465fc788a86f0735177e2b89cc2f0a3c9e4f0"
+      "RemoteSha": "970347f38c1a2758a8c1d73f580c78bcb10d281e"
     },
     "readr": {
       "Package": "readr",
